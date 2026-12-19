@@ -1,0 +1,24 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html, body, #app {
+  height: 100%;
+}
+
+body {
+  @apply bg-canvas text-ink-primary antialiased;
+  font-family: 'Inter', system-ui, sans-serif;
+}
+
+.tp-scroll::-webkit-scrollbar {
+  height: 10px;
+  width: 10px;
+}
+.tp-scroll::-webkit-scrollbar-thumb {
+  background: #30363d;
+  border-radius: 999px;
+}
+.tp-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}
